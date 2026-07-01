@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6j0698/v1
+canonical_location: https://kanripo.org/bkk/KR6j0698/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞嚴經直指科文
+  identifiers:
+    alt_id:
+    - X14n0290
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X14/X14n0290.xml
+    old_id: X14n0290
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0698_000.yaml, hash: 'sha256:787588de72a06e958a389afa54fefbc6e8e2c661b3174d2d17c464a86fe610e9'}
+  - {seq: 1, filename: KR6j0698_001.yaml, hash: 'sha256:2bb19d7b6f183eae46fa0b9bfe30de3fa24ed22bb2b43e1acae1f0773d04618d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0698_001.markers.yaml, hash: 'sha256:14016c85e99d03de6c95dad92334941f1a5adc3d3f3f931c546b1bc80e4a1dbc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0698_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4361
+  label: 首楞嚴經直指科文
+  type: juan
+  level: 1
+hash: sha256:5ac18dc1016c23032c42cd13d6cf97470bc03bda04f44637559f7067ab846aed
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: X

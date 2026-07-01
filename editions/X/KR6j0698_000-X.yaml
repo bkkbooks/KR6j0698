@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0698/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經直指科文
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X14/X14n0290.xml
+    old_id: X14n0290
+hash: sha256:787588de72a06e958a389afa54fefbc6e8e2c661b3174d2d17c464a86fe610e9
