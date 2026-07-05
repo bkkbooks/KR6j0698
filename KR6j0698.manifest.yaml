@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0698_000.yaml, hash: 'sha256:787588de72a06e958a389afa54fefbc6e8e2c661b3174d2d17c464a86fe610e9'}
-  - {seq: 1, filename: KR6j0698_001.yaml, hash: 'sha256:2bb19d7b6f183eae46fa0b9bfe30de3fa24ed22bb2b43e1acae1f0773d04618d'}
+  - {seq: 1, filename: KR6j0698_001.yaml, hash: 'sha256:672b47c179f85909227bd19b759437e353c50596d40268d08ca278d70a2a3128'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0698_001.markers.yaml, hash: 'sha256:14016c85e99d03de6c95dad92334941f1a5adc3d3f3f931c546b1bc80e4a1dbc'}
+  - {seq: 0, role: markers, filename: assets/KR6j0698_000.markers.yaml, hash: 'sha256:7a1431d85f6fe598f71a5ff75c2cba9e25f6ccf625d6834b9a1d2d120a4c1ae5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0698_001.markers.yaml, hash: 'sha256:4507f8b6cc25dfd6578371a8f4879ddae11c0172d559d2a9b2f77aa03ebb39e4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 首楞嚴經直指科文
   type: juan
   level: 1
-hash: sha256:5ac18dc1016c23032c42cd13d6cf97470bc03bda04f44637559f7067ab846aed
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:de509862094570b1e0d2e67cb3860f9d96c71051283ce580317cb60199a4153e
 editions:
 - short: X
