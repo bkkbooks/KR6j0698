@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0698/v1
 canonical_location: https://kanripo.org/bkk/KR6j0698/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 楞嚴經直指科文
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0698_000.yaml, hash: 'sha256:787588de72a06e958a389afa54fefbc6e8e2c661b3174d2d17c464a86fe610e9'}
-  - {seq: 1, filename: KR6j0698_001.yaml, hash: 'sha256:672b47c179f85909227bd19b759437e353c50596d40268d08ca278d70a2a3128'}
+  - {seq: 1, filename: KR6j0698_001.yaml, hash: 'sha256:13eee4a30d2b86f019a4cb0b1f7a75d7225c1329ed62dc76031a520823d8e969'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0698_000.markers.yaml, hash: 'sha256:7a1431d85f6fe598f71a5ff75c2cba9e25f6ccf625d6834b9a1d2d120a4c1ae5'}
-  - {seq: 1, role: markers, filename: assets/KR6j0698_001.markers.yaml, hash: 'sha256:4507f8b6cc25dfd6578371a8f4879ddae11c0172d559d2a9b2f77aa03ebb39e4'}
+  - {seq: 1, role: markers, filename: assets/KR6j0698_001.markers.yaml, hash: 'sha256:56cd957da35546dda482e0155bf8d766b169f34e86a9b642e7981513f666fc42'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 首楞嚴經直指科文
   type: juan
   level: 1
-hash: sha256:de509862094570b1e0d2e67cb3860f9d96c71051283ce580317cb60199a4153e
+hash: sha256:2a2957b0119502df84cb304ed8de29546dbb2037cef674aad2a670a39a50d844
 editions:
 - short: X
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
